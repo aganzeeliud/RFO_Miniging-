@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Professional landing page template for product launches, SaaS, and portfolios.">
+  <meta property="og:title" content="Acme — Professional Product" />
+  <meta property="og:description" content="Launch faster with a clean, responsive landing page." />
+  <meta property="og:type" content="website" />
+  <title>Acme — Professional Product</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#94a3b8;--accent:#06b6d4;--white:#ffffff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial;line-height:1.5;color:var(--white);background:linear-gradient(180deg,#071022 0%,#071827 100%);}
+    .container{max-width:1100px;margin:0 auto;padding:40px 20px}
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:48px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:44px;height:44px;background:linear-gradient(135deg,var(--accent),#7c3aed);border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700}
+    a.logo-link{color:var(--white);text-decoration:none;font-weight:600;font-size:1.05rem}
+    nav a{color:var(--muted);text-decoration:none;margin-left:20px}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:40px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:600;margin-bottom:12px}
+    h1{font-size:2.05rem;margin:0 0 18px;color:#e6eef8}
+    p.lead{color:var(--muted);margin:0 0 24px}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent);color:#042027;padding:12px 18px;border-radius:10px;border:0;font-weight:700;cursor:pointer;text-decoration:none}
+    .btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--white)}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03);padding:18px;border-radius:12px}
+    .stats{display:flex;gap:12px;margin-top:16px}
+    .stat{flex:1;padding:12px;border-radius:8px;background:rgba(255,255,255,0.02);text-align:center}
+    .stat b{display:block;font-size:1.2rem}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:48px 0}
+    .feature{background:rgba(255,255,255,0.02);padding:18px;border-radius:10px}
+    .feature h3{margin:0 0 8px}
+    footer{border-top:1px solid rgba(255,255,255,0.03);margin-top:48px;padding-top:20px;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.features{grid-template-columns:1fr 1fr}.container{padding:28px 16px}}
+    @media (max-width:560px){.features{grid-template-columns:1fr}.nav{display:none}.logo-link{font-size:0.95rem}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">A</div>
+        <a class="logo-link" href="#">Acme</a>
+      </div>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero" role="main">
+      <section>
+        <div class="eyebrow">Launch faster • Built for teams</div>
+        <h1>Beautiful, performant landing pages that convert.</h1>
+        <p class="lead">Ship a polished presence for your product without reinventing the wheel. Fast to set up, easy to customize, and optimized for conversions.</p>
+        <div class="cta">
+          <a class="btn" href="#contact">Get started — Free trial</a>
+          <a class="btn secondary" href="#features">Learn more</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1.2k+</b> customers</div>
+          <div class="stat"><b>99.95%</b> uptime</div>
+          <div class="stat"><b>2.3x</b> conversion uplift</div>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3>Ready-to-use</h3>
+          <p style="color:var(--muted);margin:8px 0 14px;">Includes sections for features, pricing, and contact. Clean HTML/CSS — no build step required.</p>
+          <ul style="color:var(--muted);margin:0;padding-left:18px">
+            <li>Responsive layout</li>
+            <li>Accessible markup</li>
+            <li>Customizable styles</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <section id="features" class="features" aria-label="Key features">
+      <div class="feature">
+        <h3>Conversion-focused</h3>
+        <p style="color:var(--muted);margin:6px 0 0">Built with clear CTAs and concise messaging to drive signups.</p>
+      </div>
+      <div class="feature">
+        <h3>Performance</h3>
+        <p style="color:var(--muted);margin:6px 0 0">Small, optimized assets for fast load times and great Core Web Vitals.</p>
+      </div>
+      <div class="feature">
+        <h3>Customizable</h3>
+        <p style="color:var(--muted);margin:6px 0 0">Adjust colors, copy, and sections to match your brand in minutes.</p>
+      </div>
+    </section>
+
+    <section id="pricing" style="margin-bottom:40px">
+      <h2 style="margin:0 0 14px">Simple pricing</h2>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <div class="card" style="flex:1;min-width:220px">
+          <h3>Starter</h3>
+          <p style="color:var(--muted);margin:4px 0 12px">Free • Perfect for prototypes</p>
+          <p style="font-weight:700;margin:0 0 12px">$0 / month</p>
+          <a class="btn" href="#contact">Start free</a>
+        </div>
+        <div class="card" style="flex:1;min-width:220px">
+          <h3>Business</h3>
+          <p style="color:var(--muted);margin:4px 0 12px">For growing teams</p>
+          <p style="font-weight:700;margin:0 0 12px">$29 / month</p>
+          <a class="btn" href="#contact">Buy now</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-bottom:24px">
+      <h2 style="margin:0 0 8px">Get in touch</h2>
+      <p style="color:var(--muted);margin:0 0 12px">Questions or custom plans? Email <a href="mailto:hello@acme.example" style="color:var(--accent)">hello@acme.example</a></p>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Acme — All rights reserved</div>
+      <div style="display:flex;gap:14px"><a href="#" style="color:var(--muted);text-decoration:none">Privacy</a><a href="#" style="color:var(--muted);text-decoration:none">Terms</a></div>
+    </footer>
+  </div>
+
+  <script>
+    // small script: current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
